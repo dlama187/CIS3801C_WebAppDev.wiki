@@ -1,0 +1,1 @@
+Welcome to my student project. It is for a movie theater. 
